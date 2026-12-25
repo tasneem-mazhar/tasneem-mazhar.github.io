@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://tasneem-mazhar.github.io/">
+<title>Bits and Atoms • Tasneem Mazhar</title>
+<meta name="description" content="Tasneem Mazhar on phase-change memory, computational materials physics and teaching electronics at BRAC University.">
+<link rel="stylesheet" href="/assets/bits-and-atoms/portfolio.css"></head>
+<body><a class="skip" href="#story">Skip to my story</a>
+<header><div class="wrap row mast">
+<a class="logo" href="#story">Bits <em>and</em> Atoms</a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#story" aria-current="location">My story</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#cv">CV</a><a href="#contact">Contact <span class="arr">↓</span></a></nav></div><div class="progress"></div></header>
+<main>
+<section class="wrap hero" id="story">
+<div class="intro">
+<div class="identity"><img src="/images/Tasneem.jpg" width="60" height="60" alt="Tasneem Mazhar"><div><strong>Tasneem Mazhar</strong><small>Lecturer at BRAC University · MSc student at NSU</small></div></div>
+<h1>It started with<br>a <em>memory cell.</em></h1>
+<p>I started my research in phase-change memory. I wanted to know how the shape of a tiny amorphous region could change the resistance of an entire cell.</p>
+<p>That question led me from the device to the atoms inside it. To move into computational materials physics, I needed a stronger foundation in mathematics. That’s why I started my master’s in Applied Mathematics and Computational Sciences (AMCS) at North South University.</p>
+<p>Today I study how replacing tungsten with calcium affects magnetism in WO₃.</p>
+<div class="actions"><a class="primary" href="#research">Explore my research <span class="arr">↓</span></a><a class="link" href="#thesis">My MSc thesis <span class="arr">↓</span></a></div>
+</div>
+<figure id="lattice" class="crystal" aria-label="Interactive schematic of a tungsten trioxide crystal">
+<div class="row"><span class="panelTitle">Fig. 01 &nbsp; / &nbsp; WO₃ lattice</span><button id="reset" aria-label="Reset lattice orientation"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v5h5M3 8a7 7 0 1 1 .5 6"/></svg>Reset</button></div>
+<canvas id="model" tabindex="0" aria-label="Schematic lattice. Drag or use arrow keys to rotate. Use the controls below to replace one tungsten atom with calcium." width="540" height="470">WO₃ crystal with calcium replacing one tungsten site.</canvas>
+<figcaption><div class="legend"><span>Tungsten</span><span>Oxygen</span><span id="calcium">Calcium</span></div>
+<div class="hint">Drag to rotate &nbsp;·&nbsp; Schematic, not to scale</div>
+<div class="seg" id="doping" role="group" aria-label="Choose crystal composition"><button aria-pressed="false">Pristine WO₃</button><button aria-pressed="true">Ca-doped WO₃</button></div></figcaption>
+</figure></section>
+<section id="research" aria-label="Research">
+<div class="wrap"><div class="row sectionStart"><span class="eyebrow">Selected research</span><span>01 — 04</span></div>
+<article class="split" id="pcm">
+<div class="text">
+<div class="num"><b>01</b> Phase-change memory · COMSOL</div>
+<h2>How does amorphous growth change cell resistance?</h2>
+<p>I studied a phase-change material called GST-225 (Ge₂Sb₂Te₅). A RESET pulse drives current through the cell. Joule heating can melt part of the crystalline GST. If it cools fast enough, that part solidifies into a more resistive, amorphous state.</p>
+<p>I wanted to see how the cell’s total resistance would change if that region grew across the cell or along it. In COMSOL, I varied its width and length inside a 400 × 80 nm cell.</p>
+<p>As the region widened, it squeezed the crystalline paths along its sides. At a width of 78 nm, increasing its length from 100 to 400 nm raised the simulated resistance from about 11 to 40 kΩ.</p>
+</div>
+<figure class="plate pcmPlate">
+<div class="eyebrow">COMSOL &nbsp; / &nbsp; Cell geometry</div>
+<h3>How much room is left for current?</h3>
+<svg viewBox="0 0 460 184" role="img" aria-labelledby="geomTitle">
+<title id="geomTitle">Top view of a 400 by 80 nm GST cell with a central amorphous region</title>
+<defs><pattern id="cryst" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#c5e2dc"/><circle cx="4.5" cy="4.5" r="1.45" fill="#568c89"/></pattern><pattern id="amorph" width="31" height="32" patternUnits="userSpaceOnUse"><rect width="31" height="32" fill="#efb292"/><path d="M0 4L9 9 25 3 23 17 8 24 0 18M9 9L8 24 20 32M23 17L31 18" fill="none" stroke="#b77051" stroke-width=".7"/><g fill="#ac5131"><circle cx="9" cy="9" r="2.5"/><circle cx="25" cy="3" r="2.3"/><circle cx="23" cy="17" r="2.4"/><circle cx="8" cy="24" r="2.4"/></g></pattern></defs>
+<g stroke="#756f65" fill="none"><path d="M42 34V24H203M261 24H442V34M34 49H26V129H34"/></g>
+<g fill="#384542" font-size="15" text-anchor="middle"><text x="232" y="29">400 nm</text><text transform="translate(17,89) rotate(-90)">80 nm</text></g>
+<rect x="42" y="49" width="400" height="80" fill="url(#cryst)" stroke="#2f6966"/>
+<rect id="amorphous" x="192" y="50" width="100" height="78" fill="url(#amorph)" stroke="#a43f23" stroke-width=".8"/>
+<path fill="#243e48" d="M34 45h8v88h-8zM442 45h8v88h-8z"/>
+<g font-size="16" fill="#39423e"><rect x="103" y="155" width="13" height="13" fill="#568c89"/><text x="123" y="167">Crystalline</text><rect x="242" y="155" width="13" height="13" fill="#b85932"/><text x="262" y="167">Amorphous</text></g>
+</svg>
+<div class="seg" id="widths" role="group" aria-label="Compare three amorphous geometries"><button aria-pressed="false">Narrow</button><button aria-pressed="true">Wider</button><button aria-pressed="false">Full length</button></div>
+<div class="row pcmData" aria-live="polite"><span id="dimensions">78 nm wide<br>100 nm long</span><strong id="ohms">≈ 11 kΩ</strong></div>
+<figcaption class="caption">The top view shows three geometries I tested. The resistance is for the entire cell.</figcaption></figure>
+</article>
+<article class="split" id="drift"><div class="text">
+<div class="num">Electrical measurements &nbsp; / &nbsp; IEEE NMDC 2024</div>
+<h2>What happens after the pulse ends?</h2>
+<p>Even after we finish writing a bit, its resistance can keep rising. We call this <strong>resistance drift</strong>. For our paper, we asked whether changing the way we programmed a cell could slow that rise.</p>
+<p>We tested three pulse schemes on capped GST-225 line cells. Repeated pulses with sharp edges and increasing amplitudes gave the lowest drift exponents. A single 6 V pulse with slower edges gave the highest.</p>
+<p>Cell width mattered too. At similar programmed resistances, narrower cells drifted faster than wider ones.</p>
+<a class="link" href="#paper">See the paper <span class="arr">↓</span></a>
+</div>
+<figure class="pulsePlate">
+<div class="panelTitle">Programming pulses &nbsp; / &nbsp; 200 ns each</div>
+<div class="protocol"><svg viewBox="0 0 160 60" aria-hidden="true"><path d="M3 53H25L38 7H122L135 53H157"/></svg><div><strong>Single pulse · 6 V</strong><span>25 ns rise and fall times</span></div></div>
+<div class="protocol"><svg viewBox="0 0 160 60" aria-hidden="true"><path d="M3 53H24L29 30H131L136 53H157"/></svg><div><strong>Single pulse · 3 V</strong><span>About 10 ns rise and fall times</span></div></div>
+<div class="protocol"><svg viewBox="0 0 160 60" aria-hidden="true"><path d="M3 53H10L12 38H46L48 53H61L63 29H97L99 53H112L114 19H148L150 53H157"/></svg><div><strong>Repeated pulses</strong><span>Sharp edges, increasing amplitude</span></div></div>
+<figcaption>Pulse shapes are schematic. We measured drift by tracking resistance over time. A smaller exponent <i>ν</i> in R(t) ∝ t<sup>ν</sup> means slower drift.</figcaption>
+</figure>
+</article></div>
+<div class="dark" id="thesis">
+<article class="wrap split"><div class="text"><div class="num"><b>02</b> MSc thesis · North South University</div>
+<h2>Which atoms carry the magnetic moment?</h2>
+<p>In my first project, I could draw the shape of a region and calculate its resistance. In my thesis, I start with the positions of atoms and calculate how their electrons behave.</p>
+<p>I use spin-polarized density functional theory in Quantum ESPRESSO to compare pristine WO₃ with a 32-atom cell in which calcium replaces one tungsten atom.</p>
+<p>Calcium contributes very little to the magnetic moment in this calculation. Most of the moment comes from oxygen, a result I also see in the oxygen 2p orbitals.</p>
+<a href="#lattice" class="link" id="backModel">Compare the two lattices <span class="arr">↑</span></a></div>
+<div class="data"><div class="panelTitle">Ca-doped WO₃ &nbsp; / &nbsp; Step 50</div>
+<table aria-label="Bader spin moments at step 50"><thead><tr><th scope="col">Element</th><th scope="col">Spin moment (μ<sub>B</sub>)</th></tr></thead><tbody><tr class="oxygen"><td>Oxygen</td><td>+2.075</td></tr><tr><td>Tungsten</td><td>−0.099</td></tr><tr><td>Calcium</td><td>+0.010</td></tr></tbody><tfoot><tr><td>Total</td><td>+1.986</td></tr></tfoot></table>
+<p class="caption">I used Bader analysis to divide the spin density among atoms. The sum agrees with the cell moment of 1.99 μ<sub>B</sub> at step 50 of the fixed-cell relaxation.</p></div></article></div>
+<div class="wrap projects">
+<article id="tife">
+<div class="num"><b>03</b> Hydrogen in alloys</div>
+<div class="alloyIntro"><h2>Where does hydrogen settle?</h2>
+<div><p>My teammates and I tested different starting positions for hydrogen in TiFe, HfFe and TiNi. We let the structures relax and compared their energies. These plots show how different starting positions can lead to clusters of final positions.</p>
+<a class="link" href="https://github.com/tasneem-mazhar/CompMatTiFe">Project on GitHub <span class="arr"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></span></a></div></div>
+<div class="collage">
+<button aria-label="Enlarge TiFe · Relaxation" aria-haspopup="dialog"><img loading="lazy" alt="3D view of the initial and final positions in TiFe." src="/assets/bits-and-atoms/TiFe_arrows.webp"><span class="tagline">TiFe · Relaxation<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></span></button><button aria-label="Enlarge HfFe · Relaxation" aria-haspopup="dialog"><img loading="lazy" alt="3D view of the initial and final positions in HfFe." src="/assets/bits-and-atoms/HfFe_arrows.webp"><span class="tagline">HfFe · Relaxation<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></span></button><button aria-label="Enlarge HfFe · Top view" aria-haspopup="dialog"><img loading="lazy" alt="Final positions of H, Fe and Hf in the xy plane. The axes show fractional coordinates." src="/assets/bits-and-atoms/hffe_projection_xy.webp"><span class="tagline">HfFe · Top view<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></span></button>
+</div>
+<p class="caption">In the 3D plots, arrows connect the starting positions in blue to the final positions in orange. The top view of HfFe uses colour to distinguish the elements. Select a plot to enlarge it.</p>
+</article>
+<article class="split" id="fefet">
+<div class="text">
+<div class="num"><b>04</b> Ferroelectric memory · FeFET modelling</div>
+<h2>Can I write one bit and leave the other alone?</h2>
+<p>I modelled a ferroelectric layer under a single gate in COMSOL. A 10 nm notch separates two blocks, with a thin bridge between them. I used the direction of polarization in each block to represent a bit. Up means 0 and down means 1.</p>
+<p>When I applied 2.0 V across the left block and 0.8 V across the right for 20 ns, a reversed region spread 17.7 nm into the right block. This happened even below the model’s nominal 1 V switching threshold.</p>
+<p>Two changes worked independently. I could reduce the voltage across the right block to 0.4 V or keep it at 0.8 V and shorten the pulse to 8 ns. In both cases, the right block recovered.</p>
+<p><strong>Four simulated states.</strong> Select a 20 ns write operation to see the original COMSOL plots. Each starts at 00.</p>
+<div class="seg stateChoice" id="bits" role="group" aria-label="Select simulated write operation">
+<button aria-pressed="false">00<small>Hold</small></button>
+<button aria-pressed="true">10<small>Left</small></button>
+<button aria-pressed="false">01<small>Right</small></button>
+<button aria-pressed="false">11<small>Both</small></button>
+</div>
+<table class="feTable"><thead><tr><th id="runCode">Run D</th><th>Left</th><th>Right</th></tr></thead><tbody><tr><th>Voltage across block</th><td id="lv"></td><td id="rv"></td></tr><tr><th>P<sub>f</sub> at 40 ns (C/m²)</th><td id="lp"></td><td id="rp"></td></tr></tbody></table>
+<p class="caption">I used two electrodes to represent the channel potentials. This idealized model tests writing only. It does not simulate transistor readout or establish a physical switching speed.</p>
+</div>
+<figure class="plate fePlate">
+<div class="row"><span class="eyebrow" id="feLabel">COMSOL / Run D</span><button id="expand" aria-haspopup="dialog">Enlarge</button></div>
+<div class="seg" id="feMode" role="group" aria-label="Choose COMSOL plot"><button aria-pressed="true">Surface</button><button aria-pressed="false">Time</button></div><button id="plotButton" aria-label="Enlarge COMSOL plot" aria-haspopup="dialog"><img id="fePlot" alt="Polarization in the notched ferroelectric layer" width="949" height="575"></button>
+<figcaption><h3 id="writeTitle" aria-live="polite"></h3><p id="feCaption"></p><p class="caption" id="plotType"></p></figcaption>
+</figure>
+</article>
+</div>
+<dialog id="lightbox" aria-labelledby="dialogTitle"><div class="row"><b id="dialogTitle"></b><button id="closePlot" autofocus>Close ×</button></div><img id="largeImage" alt=""><p id="zoomCaption"></p></dialog>
+</section>
+<section class="wrap" id="publications"><div class="row sectionStart"><span class="eyebrow">Publications &amp; talks</span><span>2024 — 2025</span></div>
+<div class="listing"><div><h2>In print and<br><em>in person.</em></h2><a class="link" href="https://scholar.google.com/citations?user=WnnqsTMAAAAJ&amp;hl=en">Google Scholar <span class="arr"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></span></a></div>
+<div><article id="paper"><div class="eyebrow">IEEE NMDC · 2024</div>
+<h3>Effects of Cell Aspect Ratio and Applied Pulse Parameters on Resistance Drift in Ge₂Sb₂Te₅ PCM Nanodevices</h3>
+<p><b>Tasneem Mazhar</b>, Sadid Muneer and Nafisa Noor<br>IEEE Nanotechnology Materials and Devices Conference, pp. 157–161.</p>
+<a class="link" href="https://doi.org/10.1109/NMDC58214.2024.10894629">Read the paper <span class="arr"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></span></a></article>
+<article><div class="eyebrow">Poster · Dhaka · July 2025</div><h3>Resistance Drift Tuning in Ge₂Sb₂Te₅ Phase Change Memory via Cell Geometry and Pulse Engineering</h3><p>I presented this work at the BEAR Summit &amp; National Semiconductor Symposium. The poster was selected among the top 15 in the semiconductor category.</p></article></div></div></section>
+<section class="wrap" id="teaching"><div class="row sectionStart"><span class="eyebrow">Teaching</span><span>BRAC University</span></div>
+<div class="listing"><div><h2>In the classroom.</h2><p>I teach electronics in the Department of Computer Science and Engineering and coordinate the CSE350L lab.</p></div>
+<div><details open><summary><span>CSE250</span>Circuits and Electronics</summary><p>We use Kirchhoff’s laws, nodal and mesh analysis, and equivalent circuits to work out where current flows in DC and AC networks.</p></details>
+<details><summary><span>CSE251</span>Electronic Devices and Circuits</summary><p>We connect the physics of diodes and transistors to their behaviour in rectifiers, switching circuits and amplifiers.</p></details>
+<details><summary><span>CSE350</span>Digital Electronics and Pulse Techniques</summary><p>We study logic families, wave shaping and timing circuits, then build and test circuits in the lab.</p></details></div></div></section>
+<section class="wrap" id="cv"><div class="row sectionStart"><span class="eyebrow">Curriculum vitae</span><span>Dhaka, Bangladesh</span></div>
+<div class="listing"><div><h2>My path so far.</h2>
+<div class="cv-links">
+<a href="/files/Tasneem_Mazhar_CV.pdf" target="_blank" rel="noopener" class="primary">View CV (PDF) <svg aria-hidden="true" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 14L14 2M3 2h11v11"/></svg></a>
+<a href="/files/Tasneem_Mazhar_CV.pdf" download="Tasneem_Mazhar_CV.pdf" class="link">Download CV <span class="arr">↓</span></a></div></div><div>
+<article><div class="eyebrow">Education</div><h3>North South University</h3><p><b>MSc in Applied Mathematics and Computational Sciences</b> · 2025–present<br>CGPA 3.78. I study magnetism in calcium-doped WO₃ under the supervision of Dr. Md. Mamun Molla.</p>
+<p><b>BSc in Electrical and Electronic Engineering</b> · 2020–2023<br>Summa cum laude, 3.93/4.00. First in the Department of Electrical and Computer Engineering, class of 2023.</p></article>
+<article><div class="eyebrow">Experience</div><h3>Teaching and research</h3><p><b>BRAC University</b><br>Lecturer since May 2024 and lab coordinator since February 2025.</p><p><b>North South University</b><br>Research assistant from December 2023 to December 2024. I also taught labs from February to June 2024 and worked as an undergraduate teaching assistant from May 2022 to January 2024.</p></article>
+</div></div></section>
+</main>
+<footer class="dark" id="contact"><div class="wrap"><div class="panelTitle">Get in touch</div>
+<h2><a href="mailto:tasneem.mazhar@bracu.ac.bd">tasneem.mazhar@bracu.ac.bd</a></h2>
+<div class="contact"><a href="https://github.com/tasneem-mazhar">GitHub <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></a><a href="https://scholar.google.com/citations?user=WnnqsTMAAAAJ&amp;hl=en">Google Scholar <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></a><a href="https://orcid.org/0009-0004-1694-2753">ORCID <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></a><a href="https://www.linkedin.com/in/tasneem-mazhar-82a1671b1/">LinkedIn <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14L14 2M3 2h11v11"/></svg></a></div>
+<div class="row end"><span>Bits and Atoms &nbsp; · &nbsp; Tasneem Mazhar</span><a href="#story">Back to top ↑</a></div></div></footer>
+<script src="/assets/bits-and-atoms/portfolio.js"></script></body></html>
