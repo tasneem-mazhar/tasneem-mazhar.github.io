@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.author }}</title>
+  <link rel="stylesheet" href="/assets/bits-and-atoms/portfolio.css">
+  <style>
+    main { width: min(44rem, 88%); margin: 3rem auto 6rem; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); margin: 2.5rem 0 1.5rem; }
+    h2, h3 { font-size: 1.6rem; margin: 2rem 0 1rem; }
+    main p, main li { margin: 1rem 0; }
+    main img { max-width: 100%; height: auto; }
+    .return { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="logo" href="/">Bits <em>and</em> Atoms</a>
+    <h1>{{ page.title | escape }}</h1>
+    {{ content }}
+    <p class="return"><a href="/">Tasneem Mazhar</a> · <a href="/sitemap/">Site map</a> · <a href="/#cv">CV</a></p>
+  </main>
+</body>
+</html>
